@@ -12739,16 +12739,16 @@
         },
         {
             "name": "zenstruck/foundry",
-            "version": "v2.10.2",
+            "version": "v2.10.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zenstruck/foundry.git",
-                "reference": "51564e2240be249d064d058e24bc57a21a2ecff9"
+                "reference": "c30a800d5c8a2cf32813bfd89d3f16bbb40e582d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zenstruck/foundry/zipball/51564e2240be249d064d058e24bc57a21a2ecff9",
-                "reference": "51564e2240be249d064d058e24bc57a21a2ecff9",
+                "url": "https://api.github.com/repos/zenstruck/foundry/zipball/c30a800d5c8a2cf32813bfd89d3f16bbb40e582d",
+                "reference": "c30a800d5c8a2cf32813bfd89d3f16bbb40e582d",
                 "shasum": ""
             },
             "require": {
@@ -12847,7 +12847,7 @@
             ],
             "support": {
                 "issues": "https://github.com/zenstruck/foundry/issues",
-                "source": "https://github.com/zenstruck/foundry/tree/v2.10.2"
+                "source": "https://github.com/zenstruck/foundry/tree/v2.10.3"
             },
             "funding": [
                 {
@@ -12859,7 +12859,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-07-19T09:52:34+00:00"
+            "time": "2026-07-20T16:59:23+00:00"
         }
     ],
     "aliases": [],
