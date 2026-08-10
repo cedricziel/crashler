@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f8e2f414feedc2045dcbdb04a6d30728",
+    "content-hash": "766a4421b93221387e2a7563e2af2f53",
     "packages": [
         {
             "name": "api-platform/documentation",
@@ -2516,16 +2516,16 @@
         },
         {
             "name": "flow-php/filesystem",
-            "version": "0.41.1",
+            "version": "0.42.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/filesystem.git",
-                "reference": "bff76dfc12e3b808b4be2ca02e6ed64d8249ebd8"
+                "reference": "8b3a3f198e0cb7f5d334ecc3cf927db603c96592"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/filesystem/zipball/bff76dfc12e3b808b4be2ca02e6ed64d8249ebd8",
-                "reference": "bff76dfc12e3b808b4be2ca02e6ed64d8249ebd8",
+                "url": "https://api.github.com/repos/flow-php/filesystem/zipball/8b3a3f198e0cb7f5d334ecc3cf927db603c96592",
+                "reference": "8b3a3f198e0cb7f5d334ecc3cf927db603c96592",
                 "shasum": ""
             },
             "require": {
@@ -2564,7 +2564,7 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/filesystem/issues",
-                "source": "https://github.com/flow-php/filesystem/tree/0.41.1"
+                "source": "https://github.com/flow-php/filesystem/tree/0.42.0"
             },
             "funding": [
                 {
@@ -2576,20 +2576,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-06-30T13:42:52+00:00"
+            "time": "2026-07-18T18:29:11+00:00"
         },
         {
             "name": "flow-php/parquet",
-            "version": "0.41.1",
+            "version": "0.42.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/parquet.git",
-                "reference": "f44b5ae6a9fb75cc3390526e6ffb23ea28e8b457"
+                "reference": "14255d16a4c7e981fc39fd355a97a12d9770f814"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/parquet/zipball/f44b5ae6a9fb75cc3390526e6ffb23ea28e8b457",
-                "reference": "f44b5ae6a9fb75cc3390526e6ffb23ea28e8b457",
+                "url": "https://api.github.com/repos/flow-php/parquet/zipball/14255d16a4c7e981fc39fd355a97a12d9770f814",
+                "reference": "14255d16a4c7e981fc39fd355a97a12d9770f814",
                 "shasum": ""
             },
             "require": {
@@ -2633,7 +2633,7 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/parquet/issues",
-                "source": "https://github.com/flow-php/parquet/tree/0.41.1"
+                "source": "https://github.com/flow-php/parquet/tree/0.42.0"
             },
             "funding": [
                 {
@@ -2645,11 +2645,11 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-06-29T07:25:46+00:00"
+            "time": "2026-07-13T11:39:09+00:00"
         },
         {
             "name": "flow-php/snappy",
-            "version": "0.41.1",
+            "version": "0.42.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/snappy.git",
@@ -2692,7 +2692,7 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/snappy/issues",
-                "source": "https://github.com/flow-php/snappy/tree/0.41.1"
+                "source": "https://github.com/flow-php/snappy/tree/0.42.0"
             },
             "funding": [
                 {
@@ -2708,16 +2708,16 @@
         },
         {
             "name": "flow-php/telemetry",
-            "version": "0.41.1",
+            "version": "0.42.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/telemetry.git",
-                "reference": "28d2e7bb19e1be272a1b0c3eeba8609e3e59e179"
+                "reference": "ff31bbcea95ebcbc7facf4db9f13051f01457808"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/telemetry/zipball/28d2e7bb19e1be272a1b0c3eeba8609e3e59e179",
-                "reference": "28d2e7bb19e1be272a1b0c3eeba8609e3e59e179",
+                "url": "https://api.github.com/repos/flow-php/telemetry/zipball/ff31bbcea95ebcbc7facf4db9f13051f01457808",
+                "reference": "ff31bbcea95ebcbc7facf4db9f13051f01457808",
                 "shasum": ""
             },
             "require": {
@@ -2750,7 +2750,7 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/telemetry/issues",
-                "source": "https://github.com/flow-php/telemetry/tree/0.41.1"
+                "source": "https://github.com/flow-php/telemetry/tree/0.42.0"
             },
             "funding": [
                 {
@@ -2762,20 +2762,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-07-01T11:21:37+00:00"
+            "time": "2026-07-13T11:39:09+00:00"
         },
         {
             "name": "flow-php/types",
-            "version": "0.41.1",
+            "version": "0.42.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flow-php/types.git",
-                "reference": "365d8305c2cc2dbeb2b4010b61d7dd9de9efa165"
+                "reference": "0a54b6a6cffbf02b393d5ce32b225d800441970b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flow-php/types/zipball/365d8305c2cc2dbeb2b4010b61d7dd9de9efa165",
-                "reference": "365d8305c2cc2dbeb2b4010b61d7dd9de9efa165",
+                "url": "https://api.github.com/repos/flow-php/types/zipball/0a54b6a6cffbf02b393d5ce32b225d800441970b",
+                "reference": "0a54b6a6cffbf02b393d5ce32b225d800441970b",
                 "shasum": ""
             },
             "require": {
@@ -2804,7 +2804,7 @@
             ],
             "support": {
                 "issues": "https://github.com/flow-php/types/issues",
-                "source": "https://github.com/flow-php/types/tree/0.41.1"
+                "source": "https://github.com/flow-php/types/tree/0.42.0"
             },
             "funding": [
                 {
@@ -2816,7 +2816,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-05-31T10:35:39+00:00"
+            "time": "2026-07-13T11:44:19+00:00"
         },
         {
             "name": "google/protobuf",
